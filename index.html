@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Gamboa General Construction</title>
+<meta name="description" content="Gamboa General Construction. Una frase breve sobre tu negocio.">
+<meta property="og:title" content="Home | Gamboa General Construction">
+<meta property="og:description" content="Gamboa General Construction. Una frase breve sobre tu negocio.">
+<meta property="og:image" content="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=crop%2Cformat=auto%2Cwidth=1200%2Cheight=630/image/556217326/5312e56e-b5a9-4447-87a7-540f9d33de40.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Karla:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<!-- Datos estructurados para Google (copiados del sitio original) -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RoofingContractor","name":"Gamboa General Construction",
+"telephone":"+1 412-546-6820",
+"address":{"@type":"PostalAddress","streetAddress":"Broadway Avenue 1555","addressLocality":"Pittsburgh","addressRegion":"Pennsylvania","postalCode":"15216","addressCountry":"US"},
+"geo":{"@type":"GeoCoordinates","latitude":40.410701,"longitude":-80.0244281},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}]}
+</script>
+
+<style>
+/* ===== COLORES Y FUENTES (cámbialos aquí) ===== */
+:root{
+  --fondo:#f7f7f7;
+  --texto:#323335;
+  --texto-suave:#818183;
+  --boton:#000000;
+  --boton-hover:#1a1a1a;
+  --linea:#e6e7f0;
+  --fuente-titulos:"DM Serif Display", Georgia, serif;
+  --fuente-texto:"Karla", Arial, sans-serif;
+  --ancho:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fondo);color:var(--texto);font-family:var(--fuente-texto);font-size:18px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fuente-titulos);font-weight:400;line-height:1.15;color:var(--texto)}
+h1{font-size:64px}
+h2{font-size:36px;margin-bottom:24px}
+h3{font-size:24px;margin-bottom:10px}
+.contenedor{max-width:var(--ancho);margin:0 auto;padding:0 32px}
+section{padding:90px 0}
+
+/* ===== MENÚ ===== */
+header{position:absolute;top:0;left:0;right:0;z-index:50}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px}
+.nav nav{justify-self:center}
+.hamburguesa{justify-self:end}
+.logo{font-family:var(--fuente-texto);font-weight:400;font-size:18px;text-decoration:none;letter-spacing:.2px}
+.menu{display:flex;gap:34px;list-style:none}
+.menu a{text-decoration:none;font-size:17px;padding-bottom:4px;border-bottom:2px solid transparent;transition:.2s}
+.menu a:hover,.menu a.activo{border-color:var(--texto)}
+.hamburguesa{display:none;background:none;border:0;cursor:pointer;width:32px;height:24px;position:relative}
+.hamburguesa span{position:absolute;left:0;right:0;height:2px;background:var(--texto);transition:.3s}
+.hamburguesa span:nth-child(1){top:2px}.hamburguesa span:nth-child(2){top:11px}.hamburguesa span:nth-child(3){top:20px}
+.abierto .hamburguesa span:nth-child(1){top:11px;transform:rotate(45deg)}
+.abierto .hamburguesa span:nth-child(2){opacity:0}
+.abierto .hamburguesa span:nth-child(3){top:11px;transform:rotate(-45deg)}
+
+/* ===== PORTADA ===== */
+.portada{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding:0}
+.portada-texto{display:flex;flex-direction:column;justify-content:center;padding:120px max(32px, calc((100vw - var(--ancho))/2 + 32px)) 80px 64px;position:relative}
+.portada-texto p{margin:20px 0 34px;font-size:18px}
+.portada-img{background:url("https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Cwidth=1920%2Cheight=1440/image/556217326/5312e56e-b5a9-4447-87a7-540f9d33de40.jpg") center/cover no-repeat}
+.flecha{position:absolute;bottom:40px;left:64px;animation:rebote 2s infinite}
+@keyframes rebote{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+
+.boton{display:inline-block;background:var(--boton);color:#fff;text-decoration:none;padding:15px 34px;border-radius:5px;font-weight:700;font-size:17px;border:2px solid var(--boton);cursor:pointer;font-family:var(--fuente-texto);transition:.2s;align-self:flex-start}
+.boton:hover{background:var(--boton-hover)}
+
+/* ===== QUÉ HACES ===== */
+.dos-col{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.dos-col img{width:100%;aspect-ratio:1.356;object-fit:cover}
+
+/* ===== QUÉ OFRECES ===== */
+.tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.tarjetas img{width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:24px}
+
+/* ===== FOTOS (carrusel) ===== */
+.carrusel{position:relative;max-width:1000px;margin:0 auto}
+.diapos{overflow:hidden}
+.pista{display:flex;transition:transform .6s ease}
+.diapo{min-width:100%}
+.diapo img{width:90%;margin:0 auto;aspect-ratio:1.5;object-fit:cover}
+.diapo p{text-align:center;margin-top:18px}
+.flecha-c{position:absolute;top:40%;transform:translateY(-50%);background:none;border:0;cursor:pointer;padding:10px;color:var(--texto)}
+.flecha-c.izq{left:-10px}.flecha-c.der{right:-10px}
+.puntos{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.puntos button{width:10px;height:10px;border-radius:50%;border:1px solid var(--texto);background:transparent;cursor:pointer}
+.puntos button.activo{background:var(--texto)}
+
+/* ===== CÓMO TRABAJAS ===== */
+.trabajo{display:grid;grid-template-columns:1fr 1fr;gap:70px;border-top:1px solid var(--linea);padding-top:34px}
+.trabajo ul{margin:16px 0 0 22px}
+.trabajo li{margin-bottom:6px}
+
+/* ===== CONTACTO ===== */
+.contacto{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+form label{display:block;font-size:16px;margin:0 0 6px}
+form input,form textarea{width:100%;font:inherit;font-size:17px;color:var(--texto);background:transparent;border:1px solid var(--texto);border-radius:5px;padding:12px 14px;margin-bottom:20px}
+form input:focus,form textarea:focus{outline:2px solid var(--texto);outline-offset:1px}
+form textarea{min-height:140px;resize:vertical}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin-bottom:22px}
+.check input{width:auto;margin:5px 0 0}
+.aviso{margin-top:14px;font-size:16px;color:#11865c;display:none}
+.mapa iframe{width:100%;height:100%;min-height:420px;border:0;border-radius:5px}
+
+/* ===== PREGUNTAS FRECUENTES ===== */
+.faq{max-width:940px}
+.pregunta{border-bottom:1px solid var(--linea)}
+.pregunta:first-child{border-top:1px solid var(--linea)}
+.pregunta button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;background:none;border:0;cursor:pointer;padding:28px 0;text-align:left;font-family:var(--fuente-titulos);font-size:22px;color:var(--texto)}
+.pregunta svg{flex-shrink:0;transition:transform .25s}
+.pregunta.abierta svg{transform:rotate(45deg)}
+.respuesta{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.respuesta p{padding:0 0 24px}
+
+/* ===== PIE DE PÁGINA ===== */
+footer{padding:70px 0 90px}
+.legal{display:flex;flex-direction:column;align-items:flex-end;gap:10px;padding-right:12%}
+.legal a{font-size:17px;text-decoration:underline;text-align:center;min-width:200px}
+.legal a:hover{opacity:.7}
+
+/* ===== PÁGINAS ===== */
+.pagina{display:none}
+.pagina.activa{display:block}
+.sobre{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;min-height:80vh;padding-top:84px}
+.sobre div{padding-left:max(22px, calc((100vw - var(--ancho))/2 + 22px))}
+.sobre p{margin:20px 0 40px}
+.sobre img{width:100%;height:100%;max-height:520px;object-fit:cover}
+.centrado{text-align:center}
+.solo-form{max-width:640px;margin:0 auto}
+.pagina-interior{padding-top:150px}
+.galeria-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px}
+.galeria-grid img{width:100%;height:260px;object-fit:cover}
+.g-ancha{grid-column:span 2}
+
+/* ===== ANIMACIÓN AL APARECER ===== */
+.aparecer{opacity:0;transform:translateY(20px);transition:opacity .6s, transform .6s}
+.aparecer.visible{opacity:1;transform:none}
+
+/* ===== CELULAR Y TABLET ===== */
+@media (max-width:1280px){
+  h1{font-size:48px} h2{font-size:28px} h3{font-size:20px} body{font-size:16px}
+}
+@media (max-width:900px){
+  h1{font-size:40px}
+  section{padding:60px 0}
+  .contenedor{padding:0 22px}
+  .nav{grid-template-columns:1fr 0 auto}
+  .hamburguesa{display:block}
+  .menu{position:fixed;inset:84px 0 0 0;background:var(--fondo);flex-direction:column;gap:0;padding:20px 22px;transform:translateX(100%);transition:transform .3s}
+  .menu a{display:block;padding:18px 0;font-size:22px;border-bottom:1px solid var(--linea)}
+  .abierto .menu{transform:none}
+  .portada{grid-template-columns:1fr;min-height:auto}
+  .portada-img{min-height:60vh;order:2}
+  .portada-texto{padding:120px 22px 60px}
+  .flecha{display:none}
+  .dos-col,.trabajo,.contacto,.sobre,.galeria-grid{grid-template-columns:1fr;gap:34px}
+  .galeria-grid>*{grid-column:auto!important;height:240px}
+  .sobre img{order:2}
+  .tarjetas{grid-template-columns:1fr}
+  .diapo img{width:100%}
+  .flecha-c{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ========== MENÚ ========== -->
+<header id="cabecera">
+  <div class="contenedor nav">
+    <a href="#home" class="logo">Gamboa General Construction</a>
+    <nav>
+      <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#contactame">Contáctame</a></li>
+        <li><a href="#galeria">Galería</a></li>
+      </ul>
+    </nav>
+    <button class="hamburguesa" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===================== PÁGINA: HOME ===================== -->
+<div class="pagina" id="pag-home">
+
+<!-- ========== PORTADA ========== -->
+<section class="portada" id="inicio">
+  <div class="portada-img" role="img" aria-label="Foto de portada"></div>
+  <div class="portada-texto">
+    <h1>Gamboa General Construction</h1>
+    <p>Una frase breve sobre tu negocio.</p>
+    <a href="#contactame" class="boton">Contáctanos</a>
+    <a href="#" class="flecha" aria-label="Bajar" onclick="document.getElementById('que-haces').scrollIntoView({behavior:'smooth'});return false;">
+      <svg width="12" height="26" viewBox="0 0 12 26"><path fill="currentColor" d="M1.55 18H0l5.57 7.18L11.14 18H9.59l-4.02 5.18z"/><path stroke="currentColor" d="M5.5 22.5V.5" stroke-linecap="square"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ========== QUÉ HACES ========== -->
+<section id="que-haces">
+  <div class="contenedor dos-col aparecer">
+    <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Cwidth=1200%2Cheight=885/image/556217327/8b515e99-10cc-4e4c-9db7-4532335ea3be.jpg" alt="Qué hacemos" loading="lazy">
+    <div>
+      <h2>Qué haces</h2>
+      <p>Cuenta en 2 o 3 frases qué haces: qué ofreces, con quién trabajas y qué pasa cuando alguien te contacta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== QUÉ OFRECES ========== -->
+<section id="servicios">
+  <div class="contenedor">
+    <h2>Qué ofreces</h2>
+    <div class="tarjetas aparecer">
+      <div>
+        <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Ctrim=912;0;912;0%2Cwidth=800%2Cheight=800/image/556217328/b21f8109-8f67-4bf1-af0e-45e1080e0620.jpg" alt="Servicio uno" loading="lazy">
+        <h3>Producto o servicio uno</h3>
+        <p>Explica qué es y para quién es. Añade un precio o un precio inicial si lo tienes.</p>
+      </div>
+      <div>
+        <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Ctrim=768;0;768;0%2Cwidth=800%2Cheight=800/image/556217329/9e47f096-e976-4939-8eda-85db7e0c348a.jpg" alt="Servicio dos" loading="lazy">
+        <h3>Producto o servicio dos</h3>
+        <p>Explica qué es y para quién es. Añade un precio o un precio inicial si lo tienes.</p>
+      </div>
+      <div>
+        <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Ctrim=0;912;0;912%2Cwidth=800%2Cheight=800/image/556217330/7ff771ea-fab4-492e-9d9b-5ea675da3c4c.jpg" alt="Servicio tres" loading="lazy">
+        <h3>Producto o servicio tres</h3>
+        <p>Explica qué es y para quién es. Añade un precio o un precio inicial si lo tienes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOTOS / GALERÍA ========== -->
+<section id="fotos">
+  <div class="contenedor">
+    <h2 style="text-align:center">Fotos</h2>
+    <div class="carrusel aparecer">
+      <div class="diapos">
+        <div class="pista">
+          <!-- Para añadir más fotos, copia un bloque <div class="diapo"> y cambia la imagen y el texto -->
+          <div class="diapo">
+            <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Cwidth=1600%2Cheight=1067/image/556217331/02afc37f-afed-47b1-a815-0b2a3224d773.jpg" alt="Foto 1" loading="lazy">
+            <p>Añade un pie de foto</p>
+          </div>
+          <div class="diapo">
+            <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Cwidth=1600%2Cheight=1067/image/556217332/7dc5e19b-4192-42f8-ba65-909163720fe0.jpg" alt="Foto 2" loading="lazy">
+            <p>Añade un pie de foto</p>
+          </div>
+        </div>
+      </div>
+      <button class="flecha-c izq" aria-label="Anterior"><svg width="15" height="28" viewBox="0 0 10 19"><polyline points="8,1 1,9.5 8,18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="flecha-c der" aria-label="Siguiente"><svg width="15" height="28" viewBox="0 0 10 19"><polyline points="2,1 9,9.5 2,18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="puntos"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CÓMO TRABAJAS ========== -->
+<section id="como-trabajo">
+  <div class="contenedor">
+    <h2>Cómo trabajas</h2>
+    <div class="trabajo aparecer">
+      <div>
+        <p>Explica cómo trabajas con tus clientes: cómo acordáis el precio, cómo mantienes el contacto y qué pasa después.</p>
+        <ul>
+          <li>Qué pasa después de que alguien te contacte.</li>
+          <li>Cómo funcionan los precios.</li>
+          <li>Cómo localizarte si algo sale mal.</li>
+        </ul>
+      </div>
+      <div>
+        <p><em>Añade aquí pruebas reales cuando las tengas: licencias, membresías, seguros, garantías o reseñas que hayas recopilado. Déjalo vacío hasta entonces.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACTO ========== -->
+<section id="contacto-inicio">
+  <div class="contenedor contacto aparecer">
+    <div>
+      <h2>Ponte en contacto</h2>
+      <form class="form-contacto">
+        <label for="h-nombre">Nombre *</label>
+        <input id="h-nombre" name="nombre" required>
+        <label for="h-correo">Correo electrónico *</label>
+        <input id="h-correo" name="correo" type="email" required>
+        <label for="h-mensaje">Mensaje *</label>
+        <textarea id="h-mensaje" name="mensaje" required></textarea>
+        <label class="check"><input type="checkbox" required> Acepto que mis datos se usen para responder a mi mensaje.</label>
+        <button type="submit" class="boton">Enviar</button>
+        <p class="aviso">¡Gracias! Se abrió tu programa de correo para enviar el mensaje.</p>
+      </form>
+    </div>
+    <div class="mapa">
+      <iframe title="Google maps" loading="lazy" allowfullscreen
+        src="https://maps.google.com/maps?q=1555%20Broadway%20Ave,%20Pittsburgh,%20PA%2015216&z=15&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PREGUNTAS FRECUENTES ========== -->
+<section id="preguntas">
+  <div class="contenedor faq">
+    <h2>Preguntas frecuentes</h2>
+    <div class="lista-faq">
+      <div class="pregunta"><button aria-expanded="false">¿Dónde te encuentras?<svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="respuesta"><p>Di dónde estás y a quién puedes ayudar: una ciudad, una región o en cualquier lugar online.</p></div></div>
+      <div class="pregunta"><button aria-expanded="false">¿Cuánto cuesta?<svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="respuesta"><p>Explica cómo pones los precios: precios fijos, tarifas por hora o un precio tras una primera conversación. Añade cifras reales cuando las tengas.</p></div></div>
+      <div class="pregunta"><button aria-expanded="false">¿Cómo empiezo?<svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="respuesta"><p>Di cuál es el primer paso (un formulario, una llamada o un mensaje) y cuánto suele tardar una respuesta.</p></div></div>
+      <div class="pregunta"><button aria-expanded="false">¿Qué necesitas de mí?<svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="respuesta"><p>Enumera lo que necesitas de antemano para que nadie tenga que preguntar dos veces.</p></div></div>
+      <div class="pregunta"><button aria-expanded="false">¿Y si tengo que cambiar o cancelar?<svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="respuesta"><p>Explica cuál es tu política, incluido el plazo de aviso si lo hay.</p></div></div>
+    </div>
+  </div>
+</section>
+
+</div><!-- fin página Home -->
+
+<!-- ===================== PÁGINA: SOBRE MÍ ===================== -->
+<div class="pagina" id="pag-sobre-mi">
+  <section class="sobre" style="padding-bottom:0">
+    <div>
+      <h1>Sobre ti</h1>
+      <p>Cuenta por qué empezaste, qué te importa y qué pueden esperar tus clientes de ti.</p>
+      <a href="#contactame" class="boton">Contáctanos</a>
+    </div>
+    <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Cwidth=1440%2Cheight=1080/image/556217326/5312e56e-b5a9-4447-87a7-540f9d33de40.jpg" alt="Sobre nosotros">
+  </section>
+</div>
+
+<!-- ===================== PÁGINA: CONTÁCTAME ===================== -->
+<div class="pagina" id="pag-contactame">
+  <section class="pagina-interior">
+    <div class="contenedor solo-form">
+      <h2 class="centrado" style="margin:60px 0 40px">Ponte en contacto</h2>
+      <form class="form-contacto">
+        <label for="c-nombre">Nombre *</label>
+        <input id="c-nombre" name="nombre" required>
+        <label for="c-correo">Correo electrónico *</label>
+        <input id="c-correo" name="correo" type="email" required>
+        <label for="c-mensaje">Mensaje *</label>
+        <textarea id="c-mensaje" name="mensaje" required></textarea>
+        <label class="check"><input type="checkbox" required> Acepto que mis datos se usen para responder a mi mensaje.</label>
+        <button type="submit" class="boton">Enviar</button>
+        <p class="aviso">¡Gracias! Se abrió tu programa de correo para enviar el mensaje.</p>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== PÁGINA: GALERÍA ===================== -->
+<div class="pagina" id="pag-galeria">
+  <section class="pagina-interior">
+    <div class="contenedor">
+      <h2 class="centrado" style="margin-bottom:60px">Tu trabajo en imágenes</h2>
+      <!-- Para cambiar una foto, reemplaza el enlace de src="..." -->
+      <div class="galeria-grid">
+        <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Cwidth=1200%2Cheight=1200/image/556217326/5312e56e-b5a9-4447-87a7-540f9d33de40.jpg" alt="Galería 1" loading="lazy">
+        <img class="g-ancha" src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Cwidth=1200%2Cheight=1200/image/556217330/7ff771ea-fab4-492e-9d9b-5ea675da3c4c.jpg" alt="Galería 2" loading="lazy">
+        <img class="g-ancha" src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Cwidth=1200%2Cheight=1200/image/556217329/9e47f096-e976-4939-8eda-85db7e0c348a.jpg" alt="Galería 3" loading="lazy">
+        <img src="https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Cwidth=1200%2Cheight=1200/image/556217328/b21f8109-8f67-4bf1-af0e-45e1080e0620.jpg" alt="Galería 4" loading="lazy">
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== PIE DE PÁGINA ========== -->
+<footer>
+  <div class="contenedor legal">
+    <a href="#">Aviso legal</a>
+    <a href="#">Política de privacidad</a>
+    <a href="#">Configuración de cookies</a>
+  </div>
+</footer>
+
+<script>
+/* ===== CORREO QUE RECIBE LOS MENSAJES DEL FORMULARIO (cámbialo aquí) ===== */
+const CORREO_DESTINO = "office@gamboageneralconstruction.us";
+
+/* Menú en celular */
+const cab = document.getElementById("cabecera");
+document.querySelector(".hamburguesa").onclick = () => cab.classList.toggle("abierto");
+document.querySelectorAll(".menu a").forEach(a => a.onclick = () => cab.classList.remove("abierto"));
+
+/* Carrusel de fotos (cambia solo cada 5 segundos) */
+const pista = document.querySelector(".pista");
+const diapos = pista.children;
+const puntos = document.querySelector(".puntos");
+let actual = 0;
+[...diapos].forEach((_, i) => {
+  const b = document.createElement("button");
+  b.setAttribute("aria-label", "Ir a la foto " + (i + 1));
+  b.onclick = () => ir(i);
+  puntos.appendChild(b);
+});
+function ir(i){
+  actual = (i + diapos.length) % diapos.length;
+  pista.style.transform = `translateX(-${actual * 100}%)`;
+  [...puntos.children].forEach((p, j) => p.classList.toggle("activo", j === actual));
+}
+document.querySelector(".izq").onclick = () => ir(actual - 1);
+document.querySelector(".der").onclick = () => ir(actual + 1);
+setInterval(() => ir(actual + 1), 5000);
+ir(0);
+
+/* Preguntas frecuentes (abrir/cerrar) */
+document.querySelectorAll(".pregunta button").forEach(btn => {
+  btn.onclick = () => {
+    const p = btn.parentElement, r = p.querySelector(".respuesta");
+    const abrir = !p.classList.contains("abierta");
+    p.classList.toggle("abierta", abrir);
+    btn.setAttribute("aria-expanded", abrir);
+    r.style.maxHeight = abrir ? r.scrollHeight + "px" : 0;
+  };
+});
+
+/* Cambiar de página según el menú */
+function mostrarPagina(){
+  const id = (location.hash || "#home").slice(1);
+  const pag = document.getElementById("pag-" + id) || document.getElementById("pag-home");
+  document.querySelectorAll(".pagina").forEach(p => p.classList.toggle("activa", p === pag));
+  document.querySelectorAll(".menu a").forEach(a => a.classList.toggle("activo", a.getAttribute("href") === "#" + pag.id.slice(4)));
+  document.title = ({home:"Home","sobre-mi":"Sobre mí",contactame:"Contáctame",galeria:"Galería"}[pag.id.slice(4)]) + " | Gamboa General Construction";
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", mostrarPagina);
+mostrarPagina();
+
+/* Formularios: abren el correo con el mensaje listo */
+document.querySelectorAll(".form-contacto").forEach(fm => fm.onsubmit = e => {
+  e.preventDefault();
+  const f = e.target;
+  const asunto = "Mensaje desde la web de " + f.nombre.value;
+  const cuerpo = `Nombre: ${f.nombre.value}\nCorreo: ${f.correo.value}\n\n${f.mensaje.value}`;
+  location.href = `mailto:${CORREO_DESTINO}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
+  f.querySelector(".aviso").style.display = "block";
+  f.reset();
+});
+
+/* Animación suave al bajar */
+const obs = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("visible"); obs.unobserve(x.target); } }), {threshold:.15});
+document.querySelectorAll(".aparecer").forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
